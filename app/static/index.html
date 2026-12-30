@@ -1,0 +1,74 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <title>ONE HUB AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">✦</div><div><b>ONE HUB</b><small>AI WORKSPACE</small></div></div>
+    <button class="new-chat" id="newChat">＋ <span>New chat</span></button>
+    <div class="side-label">WORKSPACE</div>
+    <button class="nav-item active" data-tool="chat">◉ <span>AI Chat</span></button>
+    <button class="nav-item" data-tool="image">▧ <span>Image Studio</span><em>soon</em></button>
+    <button class="nav-item" data-tool="voice">♬ <span>Voice Assistant</span></button>
+    <button class="nav-item" data-tool="files">▤ <span>Document helper</span></button>
+    <div class="sidebar-bottom"><div class="status-dot"></div><span>Workspace ready</span><small>v1.0</small></div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuBtn">☰</button>
+      <div><span class="crumb">Workspace</span><b id="pageTitle"> / AI Chat</b></div>
+      <div class="top-right"><span class="online"><i></i> <span id="connection">Checking</span></span><div class="avatar">OH</div></div>
+    </header>
+    <section class="content" id="chatView">
+      <div class="welcome" id="welcome">
+        <div class="orb"><span>✦</span></div>
+        <div class="eyebrow">YOUR ALL-IN-ONE AI WORKSPACE</div>
+        <h1>What can I help<br><span>you create today?</span></h1>
+        <p>Ask questions, explore ideas, write, learn and build — all in one place.</p>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Give me 5 creative YouTube video ideas.">✧ <span><b>Brainstorm ideas</b><small>Find a fresh creative direction</small></span></button>
+          <button class="suggestion" data-prompt="Explain artificial intelligence in simple Hinglish.">⌘ <span><b>Learn something</b><small>Understand a topic simply</small></span></button>
+          <button class="suggestion" data-prompt="Write a short, engaging story with a hook and twist ending.">▤ <span><b>Write a story</b><small>Turn an idea into a script</small></span></button>
+          <button class="suggestion" data-prompt="Help me plan a simple website project.">⌁ <span><b>Build a project</b><small>Plan your next big idea</small></span></button>
+        </div>
+      </div>
+      <div class="messages" id="messages" aria-live="polite"></div>
+    </section>
+    <section class="tool-panel hidden" id="imageView">
+      <div class="panel-icon">▧</div><h2>Image Studio</h2>
+      <p>Image generation is not connected in this starter version. Add a supported image provider later without exposing its secret key in the browser.</p>
+      <div class="notice">Coming next · Provider connection required</div>
+    </section>
+    <section class="tool-panel hidden" id="voiceView">
+      <div class="panel-icon">♬</div><h2>Voice Assistant</h2>
+      <p>Use the microphone button in the chat composer for speech-to-text. Browser voice support depends on your device and browser permissions.</p>
+      <button class="primary small" id="voiceTest">Test voice support</button><div id="voiceStatus" class="notice">Ready to check</div>
+    </section>
+    <section class="tool-panel hidden" id="filesView">
+      <div class="panel-icon">▤</div><h2>Document Helper</h2>
+      <p>Choose a text-based file and add its text to your next message. This starter supports TXT and text-based PDF extraction is planned for a later update.</p>
+      <label class="upload"><input type="file" id="fileInput" accept=".txt,.md,.csv"><span>＋ Choose a text file</span></label>
+      <div id="fileStatus" class="notice">No file selected</div>
+    </section>
+    <footer class="composer-wrap" id="composerWrap">
+      <div class="composer">
+        <textarea id="prompt" rows="1" placeholder="Message ONE HUB AI..." maxlength="12000"></textarea>
+        <div class="composer-actions">
+          <div class="left-actions"><button class="icon-btn" id="micBtn" title="Voice input">🎙</button><span id="attachLabel">AI can make mistakes. Check important information.</span></div>
+          <button class="send-btn" id="sendBtn" title="Send message">↑</button>
+        </div>
+      </div>
+      <div class="footer-note">ONE HUB AI · Your ideas, all in one hub</div>
+    </footer>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
